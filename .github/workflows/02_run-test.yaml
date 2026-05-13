@@ -23,7 +23,7 @@ jobs:
 
             - name: Run tests
               run: |
-                  mkdir -p reports
+                  mkdir -p rep orts
                   npm test -- --reporter=default --reporter=junit --outputFile.junit=reports/vitest-junit.xml
 
             - name: Upload test report artifact
